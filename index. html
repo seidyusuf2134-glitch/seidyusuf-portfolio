@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seid | Marketing & Digital Growth</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f4f5f7;
+      color: #2c2c2c;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 80px;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: #6c4cff;
+    }
+
+    nav a {
+      margin: 0 16px;
+      text-decoration: none;
+      color: #555;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #6c4cff;
+    }
+
+    .btn-main {
+      background-color: #6c4cff;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 70px 80px;
+    }
+
+    .hero-text {
+      max-width: 540px;
+    }
+
+    .hero-text h1 {
+      font-size: 46px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h1 span {
+      color: #6c4cff;
+    }
+
+    .hero-text h2 {
+      font-size: 26px;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero-text p {
+      font-size: 15.5px;
+      color: #6f6f6f;
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+
+    .hero-buttons a {
+      margin-right: 16px;
+    }
+
+    .btn-outline {
+      border: 2px solid #6c4cff;
+      color: #6c4cff;
+      padding: 10px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* ===== SOCIAL ICONS ===== */
+    .socials {
+      margin-top: 34px;
+    }
+
+    .socials a {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      margin-right: 10px;
+      background-color: #6c4cff;
+      color: #fff;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* ===== IMAGE ===== */
+    .hero-img img {
+      width: 380px;
+      border-radius: 18px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      header, .hero {
+        padding: 30px;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .hero-img img {
+        margin-bottom: 32px;
+      }
+    }
+  </style></head>
+<body>  <!-- HEADER -->  <header>
+    <div class="logo">S<span>eid</span>.</div><nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Skills</a>
+  <a href="#">Projects</a>
+  <a href="#">Contact</a>
+</nav>
+
+<a href="#" class="btn-main">Let’s Talk</a>
+
+  </header>  <!-- HERO SECTION -->  <section class="hero"><div class="hero-text">
+  <h1>Hi, I'm <span>Seid</span></h1>
+  <h2>Marketing & Digital Growth Student</h2>
+
+  <p>
+    I’m a marketing student with a strong interest in market research, branding,
+    and digital growth strategies. I focus on understanding consumers, analyzing
+    markets, and creating practical solutions that help businesses grow in a
+    competitive environment.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="#" class="btn-main">Hire Me</a>
+    <a href="#" class="btn-outline">View Projects</a>
+  </div>
+
+  <div class="socials">
+    <a href="#">in</a>
+    <a href="#">f</a>
+    <a href="#">x</a>
+  </div>
+</div>
+
+<div class="hero-img">
+  <!-- Replace this with YOUR photo -->
+  <img src="https://via.placeholder.com/380x480" alt="Seid profile">
+</div>
+
+  </section></body>
+</html>
